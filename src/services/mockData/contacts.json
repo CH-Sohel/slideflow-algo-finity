@@ -1,0 +1,122 @@
+[
+  {
+    "Id": 1,
+    "name": "Sarah Johnson",
+    "email": "sarah.johnson@techcorp.com",
+    "phone": "(555) 123-4567",
+    "company": "TechCorp Solutions",
+    "position": "Senior Developer",
+    "notes": "Specializes in React and Node.js development",
+    "createdAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "Id": 2,
+    "name": "Michael Chen",
+    "email": "m.chen@innovatedesign.com",
+    "phone": "(555) 234-5678",
+    "company": "Innovate Design Studio",
+    "position": "UI/UX Designer",
+    "notes": "Expert in design systems and user research",
+    "createdAt": "2024-01-16T14:20:00Z"
+  },
+  {
+    "Id": 3,
+    "name": "Emily Rodriguez",
+    "email": "emily.r@marketingpro.com",
+    "phone": "(555) 345-6789",
+    "company": "Marketing Pro Agency",
+    "position": "Marketing Manager",
+    "notes": "Focuses on digital marketing and social media campaigns",
+    "createdAt": "2024-01-17T09:15:00Z"
+  },
+  {
+    "Id": 4,
+    "name": "David Thompson",
+    "email": "david.thompson@financeplus.com",
+    "phone": "(555) 456-7890",
+    "company": "Finance Plus",
+    "position": "Financial Analyst",
+    "notes": "Experienced in investment analysis and portfolio management",
+    "createdAt": "2024-01-18T16:45:00Z"
+  },
+  {
+    "Id": 5,
+    "name": "Lisa Wang",
+    "email": "lisa.wang@healthtech.com",
+    "phone": "(555) 567-8901",
+    "company": "HealthTech Innovations",
+    "position": "Product Manager",
+    "notes": "Leading healthcare technology products and strategy",
+    "createdAt": "2024-01-19T11:30:00Z"
+  },
+  {
+    "Id": 6,
+    "name": "Robert Anderson",
+    "email": "r.anderson@consultingfirm.com",
+    "phone": "(555) 678-9012",
+    "company": "Anderson Consulting",
+    "position": "Senior Consultant",
+    "notes": "Management consulting with focus on operational efficiency",
+    "createdAt": "2024-01-20T13:20:00Z"
+  },
+  {
+    "Id": 7,
+    "name": "Jennifer Martinez",
+    "email": "jennifer.m@edutech.com",
+    "phone": "(555) 789-0123",
+    "company": "EduTech Solutions",
+    "position": "Software Engineer",
+    "notes": "Full-stack developer with expertise in educational platforms",
+    "createdAt": "2024-01-21T08:45:00Z"
+  },
+  {
+    "Id": 8,
+    "name": "Kevin O'Connor",
+    "email": "kevin.oconnor@realestate.com",
+    "phone": "(555) 890-1234",
+    "company": "Prime Real Estate",
+    "position": "Real Estate Agent",
+    "notes": "Specializes in commercial and residential properties",
+    "createdAt": "2024-01-22T15:10:00Z"
+  },
+  {
+    "Id": 9,
+    "name": "Amanda Foster",
+    "email": "amanda.foster@legalservices.com",
+    "phone": "(555) 901-2345",
+    "company": "Foster & Associates Law",
+    "position": "Attorney",
+    "notes": "Corporate law and intellectual property specialist",
+    "createdAt": "2024-01-23T12:00:00Z"
+  },
+  {
+    "Id": 10,
+    "name": "James Wilson",
+    "email": "james.wilson@manufacturing.com",
+    "phone": "(555) 012-3456",
+    "company": "Wilson Manufacturing",
+    "position": "Operations Director",
+    "notes": "Lean manufacturing and supply chain optimization expert",
+    "createdAt": "2024-01-24T10:25:00Z"
+  },
+  {
+    "Id": 11,
+    "name": "Rachel Green",
+    "email": "rachel.green@mediagroup.com",
+    "phone": "(555) 123-4560",
+    "company": "Green Media Group",
+    "position": "Creative Director",
+    "notes": "Multimedia content creation and brand strategy",
+    "createdAt": "2024-01-25T14:35:00Z"
+  },
+  {
+    "Id": 12,
+    "name": "Thomas Brown",
+    "email": "thomas.brown@startupventures.com",
+    "phone": "(555) 234-5601",
+    "company": "Startup Ventures Inc",
+    "position": "CEO",
+    "notes": "Serial entrepreneur and startup investor",
+    "createdAt": "2024-01-26T09:50:00Z"
+  }
+]
